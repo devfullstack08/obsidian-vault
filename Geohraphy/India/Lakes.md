@@ -1,4 +1,3 @@
-
 # Lakes and States
 
 | State / UT        | Important Lakes                                  |
@@ -83,7 +82,7 @@ Loktak Lake is located in Manipur.
 
 It is famous for floating islands called phumdis.
 
-Keibul Lamjao National Park, the only floating national park in the world, is located on Loktak Lake.
+**Keibul Lamjao National Park**, the only floating national park in the world, is located on Loktak Lake.
 
 ## Sambhar Lake
 
@@ -113,7 +112,7 @@ It is important for Kerala backwaters and tourism.
 
 Lonar Lake is located in Maharashtra.
 
-It is a crater lake formed by a meteorite impact.
+It is a crater lake formed by a meteorite(ઉલ્કાપિંડ) impact.
 
 It has both geological and ecological importance.
 
