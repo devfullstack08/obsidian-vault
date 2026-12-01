@@ -104,6 +104,11 @@ swindler = ઠગ
 trickster = ઠગ
 crook = ઠગ, ગુનેગાર
 facade = false outer appearance  
+leery(સાવધ) = cautious or wary due to realistic suspicions.
 
 ---
 sycophant = ચાપલૂસ
+
+---
+Desecrate = De + Sacrate 
+profane
