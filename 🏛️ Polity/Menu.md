@@ -15,6 +15,7 @@
 - President and Vice-President
 - Prime Minister and Council of Ministers
 - Parliament
+  - [[Office of Profit]]
 - Supreme Court and High Courts
 - Constitutional bodies
 - Panchayati Raj

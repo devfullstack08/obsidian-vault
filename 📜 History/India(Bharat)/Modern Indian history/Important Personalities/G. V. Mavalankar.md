@@ -19,4 +19,4 @@ Ganesh Vasudev Mavalankar
 | Article 96     | Speaker not to preside during consideration of removal |
 | Article 110(3) | Speaker's decision regarding Money Bills               |
 
-**Gujarat connection:** He participated in the Kheda Satyagraha, served in Ahmedabad Municipality and contributed to educational development in Gujarat.
+**Gujarat connection:** He participated in the **Kheda Satyagraha**, served in Ahmedabad Municipality and contributed to educational development in Gujarat.
