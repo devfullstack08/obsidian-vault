@@ -1,4 +1,4 @@
-It may:
+It may: 
 
 - add new provisions;
 - remove old provisions;

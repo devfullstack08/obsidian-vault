@@ -1,3 +1,10 @@
+## Chapter-wise study
+
+1. [[C1. Historical Background/00. Index|Historical Background]]
+2. [[C2. Making of the Indian Constitution/00. Index|Making of the Indian Constitution]]
+3. [[C3. Salient Features of the Constitution/00. Index|Salient Features of the Constitution]]
+
+## Topic-wise notes
 
 - People (background, so the event and the person stay together):
   - [[People/00. Index|People]]

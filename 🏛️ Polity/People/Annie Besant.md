@@ -1,5 +1,6 @@
 **Annie Besant** (1 October 1847 – 20 September 1933).
 
+![[annie-besant.jpg|200]]
 ## Why she matters for the Constitution
 
 She is the person behind the **Commonwealth of India Bill, 1925**, the draft that sits between Tilak’s Swaraj Bill and Motilal Nehru’s Report.
@@ -18,8 +19,8 @@ Full event: [[1. Demand for a Constituent Assembly#Commonwealth of India Bill, 1
 
 ## What to remember
 
-| Point | Fact |
-| ----- | ---- |
-| Her constitutional document | **Commonwealth of India Bill, 1925** |
-| What it asked for | Dominion status, and a bill of rights |
-| Trap | She introduced the *idea* into Parliament through Lansbury. She was not a member of the Constituent Assembly. She died in **1933**, before it existed. |
+| Point                       | Fact                                                                                                                                                   |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Her constitutional document | **Commonwealth of India Bill, 1925**                                                                                                                   |
+| What it asked for           | Dominion status, and a bill of rights                                                                                                                  |
+| Trap                        | She introduced the *idea* into Parliament through Lansbury. She was not a member of the Constituent Assembly. She died in **1933**, before it existed. |

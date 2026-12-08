@@ -38,7 +38,7 @@ The Council consists of:
 
 ---
 
-## Duties & Functions
+## Duties & Functions  
 
 Under Article 263, the Council is charged with:
 1. **Inquiring into and advising** upon disputes which may have arisen between States.
