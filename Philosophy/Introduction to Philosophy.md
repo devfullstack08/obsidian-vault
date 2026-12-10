@@ -1,8 +1,3 @@
----
-subject: Philosophy
-topic: Introduction to Philosophy
-status: draft
----
 # Introduction to Philosophy: The Three Pillars
 
 To understand any philosophical system (called a *Darshana* in Indian Philosophy), it is best to analyze it through its three fundamental pillars: **Epistemology**, **Metaphysics**, and **Ethics**.
