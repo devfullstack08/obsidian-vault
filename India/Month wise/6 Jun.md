@@ -1,6 +1,14 @@
+1 June:
+- World milk Day (2001 - FAO of the UN).
 
 5 June:
 - World Environment Day (Since 1973)
+
+7 June:
+- World Food Safety Day
+
+8 June:
+- World Oceans Day
 
 21 June:
 - International Yoga Day (Since 2015)

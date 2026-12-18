@@ -158,3 +158,7 @@ Which institution is responsible for determining India's policy repo rate?
 - [ ] First revision
 - [ ] Weekly revision
 - [ ] Monthly revision
+
+### Polity & Governance
+
+- [[Census 2027(જનગણના)|Census 2027 — dates, digital census and caste enumeration]]

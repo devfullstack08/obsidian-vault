@@ -155,34 +155,7 @@ Rivers carry stones, gravel and finer soil out of the mountains. As they reach g
 
 **From hills towards plains: Bhabar → Terai.** Major rivers do not all disappear underground in Bhabar. Farther into the plains, **Bhangar and Khadar** refer to older and newer river deposits.
 
-## 7. Mountain passes
 
-A **pass is a relatively low crossing through a mountain ridge**. Passes connect valleys and have long served as routes for travel, trade and movement across the mountains.
-
-### Jammu and Kashmir and Ladakh
-
-- **Zoji La:** connects the Kashmir Valley with **Dras and Ladakh**, on the Srinagar–Leh route.
-- **Banihal:** crosses **Pir Panjal**, connecting the Jammu side with the Kashmir Valley. A pass is the natural crossing; a tunnel is a route built through the mountain.
-- **Khardung La:** crosses the **Ladakh Range**, connecting Leh with the Nubra side.
-- **Karakoram Pass:** lies on the historic route between Ladakh and Xinjiang.
-
-### Himachal Pradesh
-
-- **Rohtang:** crosses **Pir Panjal** and connects **Kullu with Lahaul**.
-- **Bara-lacha La:** lies on the route from Lahaul towards Ladakh, near the headwater region of the Chandra and Bhaga rivers.
-- **Kunzum:** connects **Lahaul and Spiti**.
-- **Shipki La:** lies in the **Kinnaur–Tibet** border region. The Sutlej enters India near this sector, through its river valley.
-
-### Uttarakhand
-
-- **Mana and Niti:** lie in the **Chamoli** border region, towards Tibet.
-- **Lipulekh:** lies on the route from the **Pithoragarh** region towards Tibet and Kailash–Mansarovar. India administers it as part of Uttarakhand; Nepal disputes the surrounding Kalapani–Lipulekh area.
-
-### Sikkim and Arunachal Pradesh
-
-- **Nathu La and Jelep La:** connect **Sikkim with Tibet**, towards the Chumbi Valley.
-- **Sela:** lies on the route between the West Kameng side and **Tawang**, Arunachal Pradesh.
-- **Bum La:** is a border pass near **Tawang**, on the India–China frontier.
 
 ## 8. Glaciers and rivers
 
