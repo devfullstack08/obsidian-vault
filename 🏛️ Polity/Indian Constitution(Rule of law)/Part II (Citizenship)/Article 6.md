@@ -11,6 +11,7 @@ Notwithstanding Article 5, a person who has **migrated to India from the territo
 
 **Proviso:** such registration is allowed only if the person had been **resident in India for at least six months** immediately before applying.
 
+![[Article-6 -Citizenship-Flowchart.png]]
 ## Key points
 
 - **The cut-off date is 19 July 1948.** This is the date from which a **permit system** for entering India from Pakistan was introduced. It is the most tested fact in this article.

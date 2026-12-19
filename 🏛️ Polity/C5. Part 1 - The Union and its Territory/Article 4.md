@@ -27,16 +27,6 @@ These are things like:
 - **No Article 368 needed:** Article 4(2) is why Articles 2 and 3 laws pass by a **simple majority** and not by special majority. This is the key point for the exam.
 - **Easy reorganisation:** it keeps the Constitution flexible, as the Indian Union can be redrawn without a full amendment.
 - **Contrast with ceding territory:** Berubari held that giving territory to a foreign country is outside Articles 2 and 3 and needs an Article 368 amendment.
-
-## Articles 1 to 4 at a glance
-
-| Article | Core idea                                                                   |
-| ------- | --------------------------------------------------------------------------- |
-| 1       | India is a **Union of States**, with its territory in three categories      |
-| 2       | Admit or establish new States (**outside** the Union)                       |
-| 3       | Form new States and alter areas, boundaries or names (**inside** the Union) |
-| 4       | These laws amend the schedules and are **not** Article 368 amendments       |
-
 ## Exam tip
 
 Remember **Article 4(2)** and the two schedules, **First (States and UTs)** and **Fourth (Rajya Sabha seats)**. A common question asks which articles of Part I need only a simple majority.
