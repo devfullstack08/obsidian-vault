@@ -5,7 +5,7 @@
 | **13(1)** | **Pre-Constitution laws**     | All laws in force in India **before the commencement of the Constitution**, so far as they are **inconsistent** with Part III, are **void to the extent of the inconsistency**.                                                                                                                                                                                                          |
 | **13(2)** | **Post-Constitution laws**    | The State shall **not make any law** that takes away or abridges the rights in Part III. Any law made in contravention is **void to the extent of the contravention**.                                                                                                                                                                                                                   |
 | **13(3)** | **Definitions**               | **(a)** "Law" includes any **ordinance, order, bye-law, rule, regulation, notification, custom or usage** having the force of law in India.<br><br> **(b)** "Laws in force" includes laws passed or made by a legislature or competent authority **before the commencement** of the Constitution and **not previously repealed**, even if they are not in operation in particular areas. |
-| **98(3)** | **Constitutional amendments** | Nothing in this article applies to any **amendment of the Constitution made under Article 368**. This was inserted by the **24th Amendment (1971)**.<br>                                                                                                                                                                                                                                 |
+| **13(4)** | **Constitutional amendments** | Nothing in this article applies to any **amendment of the Constitution made under Article 368**. This was inserted by the **24th Amendment (1971)**.<br>                                                                                                                                                                                                                                 |
 ## Key points
 
 - **Basis of judicial review:** courts, under Articles 32 and 226, can strike down laws that violate Fundamental Rights.
@@ -64,7 +64,7 @@ If the law violates Article 14, its unconstitutional provisions would be void.
 
 - **Doctrine of eclipse:** a pre-constitutional law that conflicts with a Fundamental Right is not dead. It is **overshadowed** by the right and becomes **dormant**. If the conflict is removed, for example by a constitutional amendment, the law **revives** without re-enactment. **Bhikaji Narain Dhakras v. State of Madhya Pradesh (1955)** is the leading case. In **Ambica Mills (1974)**, a law that violated Article 19 was held to be eclipsed only as against **citizens**, so non-citizens remained bound by it.
 - **Doctrine of severability:** if the unconstitutional part of a law can be separated from the valid part, only that part is struck down. If they are inseparable, the whole law falls. **A.K. Gopalan v. State of Madras (1950)** and **R.M.D. Chamarbaugwalla (1957)** are key cases.
-- **Doctrine of waiver:** the Supreme Court has held that Fundamental Rights **cannot be waived** by a person, because they are public policy protections for the whole community. **Behram Khurshid Pesikaka v. State of Bombay (1955)** and **Olga Tellis v. Bombay Municipal Corporation (1985)** are the cases to cite.
+- **Doctrine of waiver:** the Supreme Court has held that Fundamental Rights **cannot be waived** by a person, because they are public policy protections for the whole community. **Basheshar Nath v. Commissioner of Income Tax (1959)** is the standard leading authority; **Olga Tellis (1985)** also rejects waiver of Fundamental Rights.
 - **Doctrine of prospective overruling:** a court may declare a law invalid only from the date of its judgment, protecting past actions. It was applied in **Golak Nath (1967)**.
 - **Presumption of constitutionality:** courts presume a law is valid, and the burden is on the challenger.
 
@@ -78,14 +78,14 @@ If the law violates Article 14, its unconstitutional provisions would be void.
 ## Customs, usages and personal laws
 
 - **Customs and usages** with the force of law are "law" under clause (3)(a), so they can be struck down if they violate Fundamental Rights.
-- **Personal laws:** **State of Bombay v. Narasu Appa Mali (1952)** held that uncodified personal laws are not "laws in force" under Article 13, so they are not subject to Part III. This ruling remains debated. In **Shayara Bano (2017)**, the judges applied Article 13 to triple talaq on the ground that it was recognised by a statute (the Muslim Personal Law (Shariat) Application Act, 1937), and the question of Narasu Appa Mali's correctness was not settled by a majority. As far as I know, it remains open.
+- **Personal laws:** **State of Bombay v. Narasu Appa Mali (1952)** held that uncodified personal laws are not "laws in force" under Article 13, so they are not subject to Part III. This ruling remains debated. In **Shayara Bano (2017)**, the judges applied Article 13 to triple talaq on the ground that it was recognised by a statute (the Muslim Personal Law (Shariat) Application Act, 1937), and that decision should not be presented as a unanimous resolution of all uncodified personal-law questions.
 - **Constitution itself:** Article 13 does not apply to the Constitution's own provisions, so one Fundamental Right cannot be struck down as violating another.
 
 ## Related provisions
 
 - **Article 32:** the right to move the Supreme Court. Dr. Ambedkar called it the "heart and soul" of the Constitution.
 - **Article 226:** High Courts' writ power.
-- **Article 31B and the Ninth Schedule:** laws placed in the Ninth Schedule are protected from challenge, but **I.R. Coelho v. State of Tamil Nadu (2007)** held that laws placed there after **24 April 1973** can be challenged if they violate the basic structure or Fundamental Rights.
+- **Article 31B and the Ninth Schedule:** laws placed in the Ninth Schedule are protected from challenge, but **I.R. Coelho v. State of Tamil Nadu (2007)** held that post-24 April 1973 Ninth Schedule insertions are reviewable where their impact on Fundamental Rights damages the basic structure. Not every ordinary rights violation automatically meets that test.
 - **Article 31C:** laws giving effect to certain Directive Principles are protected.
 
 ## Exam tip
@@ -97,3 +97,5 @@ Remember five points:
 - **Eclipse, severability, waiver** are the three doctrines asked most often
 - **Clause (4)** was added by the **24th Amendment (1971)**, and amendments are subject to the **basic structure** (Kesavananda)
 - **Narasu Appa Mali (1952)** on personal laws remains debated
+
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

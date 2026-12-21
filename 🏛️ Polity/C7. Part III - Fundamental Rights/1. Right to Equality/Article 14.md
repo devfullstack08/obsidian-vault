@@ -25,7 +25,7 @@ The British constitutional scholar A. V. Dicey is associated with the classical 
 
 ## Exceptions to equality before law
 
-- **Article 361:** the **President and Governors** are not answerable to any court for the exercise of their official powers, and cannot be prosecuted criminally while in office. Civil proceedings need two months' notice.
+- **Article 361:** the **President and Governors** are not answerable to any court for the exercise of their official powers, and cannot be prosecuted criminally while in office. Civil proceedings for personal acts require two months' prior notice; the clause is not a blanket notice rule for all proceedings involving government.
 - **Articles 105 and 194:** parliamentary and legislative privileges, for example freedom of speech in the House.
 - **Foreign sovereigns and diplomats:** immunity under international law.
 - **Article 31C:** laws giving effect to certain Directive Principles are protected from challenge under Article 14, to the extent upheld in Kesavananda Bharati and Minerva Mills.
@@ -62,19 +62,6 @@ A law may classify people if it satisfies both conditions:
 - **No negative equality:** a person cannot claim equal treatment with someone who received a benefit **illegally**. Article 14 does not extend equality to illegality.
 - **Reasoned decisions:** administrative orders must be based on reasons, and unexplained discretion can be struck down.
 
-## Exceptions and Constitutional Protections
-
-**Equality before law is not an absolute rule requiring identical legal procedures for every constitutional office.**
-
-Certain protections exist under the Constitution and international law.
-
-| Provision           | Protection                                                                                       |
-| ------------------- | ------------------------------------------------------------------------------------------------ |
-| **Article 361**     | President and Governors enjoy specified constitutional immunities during their terms of office   |
-| Article 105         | MPs possess constitutionally defined parliamentary privileges and immunities                     |
-| Article 194         | Corresponding privileges and immunities of State Legislature members                             |
-| Diplomatic immunity | Accredited diplomats enjoy protections under applicable international law and Indian legislation |
-
 ## Exam tip
 
 Remember five points:
@@ -84,3 +71,5 @@ Remember five points:
 - **Reasonable classification test:** intelligible differentia and rational nexus (Anwar Ali Sarkar, Dalmia)
 - **Arbitrariness test:** Royappa (1974) and Maneka Gandhi (1978), and **manifest arbitrariness** from Shayara Bano (2017)
 - **Article 361** is the main exception, for the President and Governors
+
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

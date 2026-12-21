@@ -10,6 +10,8 @@
 
 6. [[C6. Part II (Citizenship)/00. Index|Citizenship]]
 
+7. [[C7. Part III - Fundamental Rights/00. Index|Fundamental Rights]]
+
 10. [[C10. Amendment of the Constitution/00. Index|Amendment of the Constitution]]
 
 ## Topic-wise notes
@@ -24,7 +26,7 @@
   - [[Part XIV(14) - Services under the Union and the States|Part XIV (Services under the Union and the States)]]
   - [[Sixth Schedule|Sixth Schedule (Administration of Tribal Areas)]]
 - [[C4. Preamble/00. Index|Preamble]]
-- Fundamental Rights
+- [[C7. Part III - Fundamental Rights/00. Index|Fundamental Rights]]
 - Fundamental Duties
 - Directive Principles
 - President and Vice-President

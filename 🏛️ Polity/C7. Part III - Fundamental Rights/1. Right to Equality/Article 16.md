@@ -28,15 +28,10 @@
 - **Indra Sawhney v. Union of India (1992):** a nine-judge bench upheld 27% OBC reservation, set the **50% ceiling** as a rule, required the **creamy layer** to be excluded, and held that reservation under clause (4) applies **only to initial appointment, not promotion**. The Court allowed existing reservations in promotion to continue for five years after 16 November 1992.
 - **77th Amendment (1995):** The Government inserted Article 16(4A) to nullify the effect of Indra Sawhney on promotions. The 85th Amendment (2001) added consequential seniority and reversed the "catch-up" rule from Virpal Singh and Ajit Singh.
 - **M. Nagaraj v. Union of India (2006):** upheld the 77th, 81st, 82nd and 85th Amendments. The Court set **three conditions** for using clause (4A): the State must show the class is **backward**, **inadequately represented**, and that **administrative efficiency** (Article 335) is not affected.
-- **Jarnail Singh v. Lachhmi Narain Gupta (2018):** A five-judge bench declined to reconsider Nagaraj, and held that the State has no duty to collect quantifiable data on the backwardness of SCs and STs. The creamy layer principle was applied to SCs and STs in promotion. As far as I know, data on **inadequacy of representation** is still required, and it is collected **cadre-wise**. A later ruling stated that this data must be collected before providing reservation in promotion in a cadre.
+- **Jarnail Singh v. Lachhmi Narain Gupta (2018):** A five-judge bench declined to reconsider Nagaraj, and held that the State has no duty to collect quantifiable data on the backwardness of SCs and STs. The creamy layer principle was applied to SCs and STs in promotion. data on **inadequacy of representation** is still required, and it is collected **cadre-wise**. A later ruling stated that this data must be collected before providing reservation in promotion in a cadre.
 - **Mukesh Kumar v. State of Uttarakhand (2020):** there is no fundamental right to reservation in promotion. Whether to provide it is for the State.
-- **State of Punjab v. Davinder Singh (2024):** as far as I know, a seven-judge bench held that sub-classification within SCs is permitted with empirical data.
-- **Union of India v. Rohith Nathan (2026):** The Supreme Court held that parental salary or income alone cannot decide creamy-layer status for OBC candidates whose parents work in PSUs or the private sector.
+- **State of Punjab v. Davinder Singh (2024):** a seven-judge bench held that sub-classification within SCs is permitted with empirical data.
 - **A.V.S. Narasimha Rao v. State of Andhra Pradesh (1969)** and **Kailash Chand Sharma v. State of Rajasthan (2002):** residence requirements for State jobs fall under clause (3), so only **Parliament** can impose them. Kailash Chand Sharma struck down a State preference for residents of the district.
-
-## Current position
-
-Courts are still dealing with how clause (4A) works in practice. The Supreme Court has been hearing applications seeking clarifications on its 2018 Jarnail Singh judgment. Supporters of reservation in promotion argue that it is needed for fair representation at senior levels, and critics argue it affects efficiency and merit. Check the latest position before using it in an answer.
 
 ## Related articles
 
@@ -54,3 +49,5 @@ Remember five points:
 - **Clause (4)** reservation in appointments, **(4A)** promotion for SC/ST (77th, 85th Amendments), **(4B)** carry forward (81st), **(6)** EWS 10% (103rd)
 - **Indra Sawhney (1992)** on the 50% ceiling, creamy layer and no reservation in promotion, and **Nagaraj (2006)** on the three conditions
 - **Residence requirement** can be made only by **Parliament** under clause (3)
+
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

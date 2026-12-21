@@ -10,7 +10,7 @@ In Part III, unless the context requires otherwise, **"the State"** includes:
 ## Key points
 
 - **Inclusive definition.** The word "includes" means the list is not exhaustive, and courts have widened it through the phrase "other authorities".
-- **Why it matters:** Fundamental Rights are generally enforceable **against the State**, not against private persons. To claim a violation, the body must first qualify as "State".
+- **Why it matters:** Fundamental Rights are generally enforceable **against the State**, not against private persons. For a conventional claim against State action this definition matters; it is not a universal prerequisite for every Fundamental Rights remedy. See the private-action qualification below.
 - **Same definition for Part IV:** **Article 36** uses the Article 12 definition for the Directive Principles.
 - **Local authorities** include municipalities, panchayats, district boards, improvement trusts and port trusts.
 - **"Under the control of the Government of India"** covers authorities outside India's territory that the Government controls.
@@ -70,7 +70,7 @@ The central question became whether a body is financially, functionally and admi
 | **1979** | Ramana Dayaram Shetty v. International Airport Authority of India | introduced the **instrumentality or agency test**, listing factors such as government ownership of share capital, financial assistance, monopoly status, deep and pervasive State control, and public-function character.                                                                           |
 | **1981** | Ajay Hasia v. Khalid Mujib Sehravardi                             | applied these tests to a society running an engineering college and held it to be State. The Court also said that Article 14 bars arbitrary State action.                                                                                                                                           |
 | **2002** | Pradeep Kumar Biswas v. Indian Institute of Chemical Biology      | a **Seven-Judge Bench** held that the key question is whether the body is **financially, functionally and administratively dominated by or under the control of the Government**. It overruled the narrower view in **Sabhajit Tewary (1975)** and held that **CSIR** and its institutes are State. |
-| **2005** | Zee Telefilms v. Union of India                                   | as far as I know, the Supreme Court held that the **BCCI** is **not** State under Article 12. It noted that BCCI performs public functions, so writ remedies under Article 226 may still be available in appropriate cases.                                                                         |
+| **2005** | Zee Telefilms v. Union of India                                   | the Supreme Court held that the **BCCI** is **not** State under Article 12. It noted that BCCI performs public functions, so writ remedies under Article 226 may still be available in appropriate cases.                                                                         |
 | **2015** | Riju Prasad Sarma v. State of Assam                               | Clarified the distinction between the judiciary's administrative functions and its judicial functions.                                                                                                                                                                                              |
 
 ## Judiciary as "State"
@@ -84,6 +84,8 @@ The central question became whether a body is financially, functionally and admi
 
 - Fundamental Rights are generally **not enforceable against private persons**. Exceptions where the Constitution itself protects against private action: **Article 15(2)** (access to shops and public places), **Article 17** (untouchability), **Article 23** (forced labour) and **Article 24** (child labour).
 - **Article 226** lets High Courts issue writs to "any person or authority", which is wider than Article 12. A private body performing a **public function** may be reached by a writ, even if it is not State. **Binny Ltd v. V. Sadasivan (2005)** deals with this point.
+
+**Later qualification — Kaushal Kishor v. State of Uttar Pradesh (2023):** the majority held that rights under Articles 19/21 can be enforced even against persons other than the State or its instrumentalities; Justice Nagarathna differed on this point. Do not treat the traditional horizontal-rights list as exhaustive, or assume every private dispute automatically attracts an Article 32 writ.
 
 ## What is usually included or excluded (revision)
 
@@ -106,3 +108,5 @@ Remember five points:
 - Tests for "other authorities": **Mohan Lal** (rule-making power), **R.D. Shetty** (instrumentality) and **Pradeep Kumar Biswas** (financial, functional and administrative control)
 - **BCCI is not State** (Zee Telefilms, 2005)
 - Courts are not "State" when acting **judicially**, but are when acting **administratively**
+
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

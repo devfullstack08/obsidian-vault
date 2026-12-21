@@ -28,7 +28,7 @@
 - **Both prosecution and punishment must occur.** An acquittal or a prosecution that did not end in punishment does not trigger clause (2) alone.
 - **Maqbool Hussain v. State of Bombay (1953):** departmental or administrative proceedings, such as customs authority proceedings, do not constitute "prosecution", so double jeopardy does not apply. The Court said Article 20(2) incorporates the plea of _autrefois convict_.
 - **"Same offence"** means the same ingredients. The same act can lead to different offences, for example a theft and a separate offence under another law, if the ingredients differ.
-- **Statutory protection is wider.** Section 300 of the old CrPC protected against a second trial for the same facts, and as far as I know, Section 337 of the BNSS, 2023, continues this. Check the section number before quoting it in an answer.
+- **Statutory protection is wider.** Section 300 of the former CrPC and **Section 337 BNSS, 2023** provide wider protection covering acquittals and specified same-facts situations, subject to statutory exceptions.
 
 ## Clause (3): Self-incrimination
 
@@ -36,9 +36,8 @@
 - **M.P. Sharma v. Satish Chandra (1954):** search and seizure is not testimonial compulsion, so it does not violate Article 20(3).
 - **State of Bombay v. Kathi Kalu Oghad (1961):** giving fingerprints, handwriting samples or similar physical evidence does not violate Article 20(3), and only compelled personal statements are protected.
 - **Nandini Satpathy v. P.L. Dani (1978):** the right extends to all stages where information may be compelled from the accused. The Court recognised a **right to silence** during police questioning, including protection for questions that could incriminate a witness.
-- **Selvi v. State of Karnataka (2010):** as far as I know, the Supreme Court held that **narco-analysis, polygraph and brain-mapping tests** cannot be forced on a person, because involuntary administration violates Article 20(3) and Article 21. Voluntary tests with safeguards are allowed.
-- **Ritesh Sinha v. State of U.P. (2019):** as far as I know, a Magistrate can order a person to give a voice sample, which is not testimonial compulsion.
-- **Recent ruling:** The Supreme Court held that a crime scene re-enactment does not violate the right against self-incrimination. Check the full judgment before using it.
+- **Selvi v. State of Karnataka (2010):** the Supreme Court held that **narco-analysis, polygraph and brain-mapping tests** cannot be forced on a person, because involuntary administration violates Article 20(3) and Article 21. Voluntary tests with safeguards are allowed.
+- **Ritesh Sinha v. State of U.P. (2019):** a Magistrate can order a person to give a voice sample, which is not testimonial compulsion.
 - **Voluntary statements are not barred.** Only compelled testimony is protected.
 
 ## Related provisions
@@ -46,7 +45,7 @@
 - **Article 21:** protection of life and personal liberty, and the right to a fair trial.
 - **Article 22:** protection against arrest and detention.
 - **Article 359:** suspension of Fundamental Rights, except Articles 20 and 21.
-- **Section 25 to 27 of the old Evidence Act:** confessions to the police are inadmissible, and as far as I know the Bharatiya Sakshya Adhiniyam, 2023, continues this.
+- **Section 23, Bharatiya Sakshya Adhiniyam, 2023:** contains the police/custodial confession rules and the limited discovery proviso corresponding to former Evidence Act Sections 25–27. Do not say every statement made in custody is admissible or that every discovery-related statement is excluded.
 
 ## Exam tip
 
@@ -58,4 +57,4 @@ Remember five points:
 - **Clause (2)** needs **prosecution and punishment** before a **court or tribunal** (_Maqbool Hussain_)
 - **Clause (3):** physical evidence is allowed (_Kathi Kalu Oghad_), but **narco, polygraph and brain-mapping** tests cannot be forced (_Selvi_)
 
-Next I can cover Article 21 (right to life and personal liberty), or make a short quiz on Articles 12 to 20.
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

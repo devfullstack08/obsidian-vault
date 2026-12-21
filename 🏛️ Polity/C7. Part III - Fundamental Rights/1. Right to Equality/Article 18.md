@@ -22,7 +22,6 @@
 - They cannot be used as a prefix or suffix to the recipient's name. The Government has said they can be withdrawn in case of misuse.
 - The Court also said that the number of awards should not be so large as to dilute their value. The present cap is 120 Padma awards a year, excluding posthumous, NRI, foreign and OCI recipients.
 - The awards were discontinued in 1978 to 1979 under the Janata Party government, and in 1993 to 1997 during the litigation. The Padma awards were instituted in **1954**.
-- The 2026 Padma list has 131 recipients: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri.
 
 ## Case law
 
@@ -43,3 +42,5 @@ Remember five points:
 - **Bharat Ratna and Padma awards are not titles** (_Balaji Raghavan_, 1995), and cannot be used as prefix or suffix
 - Awards were stopped in **1978 to 1979** and **1993 to 1997**
 - Article 18 **completes the Right to Equality**, and **Article 363A** ended privy purses (26th Amendment, 1971)
+
+[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]
