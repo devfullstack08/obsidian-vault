@@ -7,9 +7,9 @@ Every person who is, or is deemed to be, a citizen of India under any of the **f
 
 ## Key points
 
-- **A continuity provision.** Articles 5 to 8 decide who became a citizen on **26 January 1950**. Article 10 says those persons **remain citizens**, so citizenship is not a one-day status.
+- **A continuity provision.** Articles 5–8 establish the relevant constitutional routes; Article 8 expressly permits registration applications before or after commencement. Article 10 says those persons **remain citizens**, so citizenship is not a one-day status.
 - **Subject to Parliament's law.** The continuing citizenship can be modified by a law that Parliament makes, which is the **Citizenship Act, 1955**, under Article 11. So citizenship can be **lost** under that Act, and the rights are not unconditional.
-- **Article 9 is the exception already written in.** A person who voluntarily acquired foreign citizenship never became a citizen at commencement, so Article 10 does not protect them.
+- **Article 9 is the exception already written in.** Where Article 9 excludes reliance on the relevant constitutional routes, Article 10 does not independently restore citizenship.
 - **Covers "foregoing provisions"**, which means Articles 5 to 9. Persons who become citizens **after 1950** are governed by the Citizenship Act and not by this article.
 - **Single citizenship:** India has one citizenship for the whole country, with no separate State citizenship. This is different from the US, where a person is a citizen of both the Union and a State.
 
@@ -31,4 +31,5 @@ However, India's citizenship legislation has undergone various amendments, inclu
 
 The distinction is essential:
 **Changes to the Citizenship Act are not necessarily changes to Article 10 itself.**
+
 

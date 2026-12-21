@@ -11,7 +11,7 @@ Notwithstanding Articles 5 and 6, a person who has, **after 1 March 1947**, **mi
 - **The cut-off date is 1 March 1947.** A person who went to Pakistan after that date is excluded from citizenship at commencement.
 - **Override clause:** it begins with "notwithstanding Articles 5 and 6", so it removes citizenship even from people who would otherwise qualify under Article 5, for example by birth in India.
 - **The proviso gives a way back.** A person who returned with a **permit for resettlement or permanent return** is treated as a migrant to India **on or after 19 July 1948**. They therefore fall under **Article 6(b)(ii)** and must be **registered**, with the six-month residence rule in the proviso to Article 6. They are not citizens automatically.
-- **Meaning of "migrated":** as far as I know, courts have treated migration as moving to Pakistan with the **intention of settling there**, and not a visit or temporary stay. The Supreme Court dealt with this in **Mohd. Ayub Khan v. Commissioner of Police, Madras (1965)**, so check the case before using it in an exam answer.
+- **Meaning of migration:** Do not equate every short visit with a completed migration; application can depend on the facts and judicial interpretation. The Article’s date and permanent-return permit are the main revision anchors.
 - **Only at commencement:** like Articles 5 and 6, it decides who was a citizen on **26 January 1950**. Later cases fall under the **Citizenship Act, 1955**, made under Article 11.
 - **Territory:** "now included in Pakistan" covers West Pakistan and East Pakistan, which is now Bangladesh.
 

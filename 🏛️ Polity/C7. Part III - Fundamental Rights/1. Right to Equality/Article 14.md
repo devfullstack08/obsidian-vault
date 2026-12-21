@@ -68,12 +68,12 @@ A law may classify people if it satisfies both conditions:
 
 Certain protections exist under the Constitution and international law.
 
-|Provision|Protection|
-|---|---|
-|**Article 361**|President and Governors enjoy specified constitutional immunities during their terms of office|
-|Article 105|MPs possess constitutionally defined parliamentary privileges and immunities|
-|Article 194|Corresponding privileges and immunities of State Legislature members|
-|Diplomatic immunity|Accredited diplomats enjoy protections under applicable international law and Indian legislation|
+| Provision           | Protection                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------------ |
+| **Article 361**     | President and Governors enjoy specified constitutional immunities during their terms of office   |
+| Article 105         | MPs possess constitutionally defined parliamentary privileges and immunities                     |
+| Article 194         | Corresponding privileges and immunities of State Legislature members                             |
+| Diplomatic immunity | Accredited diplomats enjoy protections under applicable international law and Indian legislation |
 
 ## Exam tip
 

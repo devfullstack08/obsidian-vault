@@ -6,6 +6,10 @@
 
 4. [[C4. Preamble/00. Index|Preamble]]
 
+5. [[C5. Part 1 - The Union and its Territory/00. Index|Union and its Territory]]
+
+6. [[C6. Part II (Citizenship)/00. Index|Citizenship]]
+
 10. [[C10. Amendment of the Constitution/00. Index|Amendment of the Constitution]]
 
 ## Topic-wise notes

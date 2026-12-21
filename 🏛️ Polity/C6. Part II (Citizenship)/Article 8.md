@@ -20,7 +20,7 @@ Notwithstanding Article 5, a person is **deemed a citizen of India** if:
 ## Later developments
 
 - **Citizenship Act, 1955:** after the Constitution, citizenship by registration for persons of Indian origin is governed by **Section 5** of the Act, made under Article 11.
-- **Overseas Citizen of India (OCI):** introduced by the 2003 amendment to the Act and effective from 2005. As far as I know, it is **not dual citizenship** and does not give the right to vote, hold public office or buy agricultural land. It gives a lifelong visa and other facilities. The earlier **PIO** card scheme was merged into OCI in 2015, so check the current rules before using specifics in an answer.
+- **Overseas Citizen of India (OCI):** introduced by the 2003 amendment to the Act and effective from 2005. It is **not dual citizenship** and does not give the right to vote, hold public office or buy agricultural land. It gives a lifelong visa and other facilities. The earlier **PIO** card scheme was merged into OCI in 2015, so check the current rules before using specifics in an answer.
 - **Dual citizenship:** India does not allow it. This follows from **Article 9** and the Citizenship Act.
 
 ## Exam tip

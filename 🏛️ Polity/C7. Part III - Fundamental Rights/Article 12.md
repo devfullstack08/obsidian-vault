@@ -93,7 +93,6 @@ The central question became whether a body is financially, functionally and admi
 
 ## Related articles
 
-- **Article 13:** laws inconsistent with Fundamental Rights are void. It uses "law" and "State" together.
 - **Article 14 and 15:** apply to State action.
 - **Article 32 and 226:** remedies for violation.
 - **Article 36:** uses the same definition for Part IV.

@@ -83,7 +83,6 @@ If the law violates Article 14, its unconstitutional provisions would be void.
 
 ## Related provisions
 
-- **Article 12:** definition of "State".
 - **Article 32:** the right to move the Supreme Court. Dr. Ambedkar called it the "heart and soul" of the Constitution.
 - **Article 226:** High Courts' writ power.
 - **Article 31B and the Ninth Schedule:** laws placed in the Ninth Schedule are protected from challenge, but **I.R. Coelho v. State of Tamil Nadu (2007)** held that laws placed there after **24 April 1973** can be challenged if they violate the basic structure or Fundamental Rights.

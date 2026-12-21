@@ -16,7 +16,7 @@ Notwithstanding Article 5, a person who has **migrated to India from the territo
 
 - **The cut-off date is 19 July 1948.** This is the date from which a **permit system** for entering India from Pakistan was introduced. It is the most tested fact in this article.
 - **Two groups of migrants:**
-    - **Before 19 July 1948:** citizenship is **automatic**, based on ordinary residence in India.
+    - **Before 19 July 1948:** citizenship follows from satisfaction of the ancestry and ordinary-residence conditions; separate registration under Article 6(b)(ii) is not required.
     - **On or after 19 July 1948:** citizenship is **not automatic**, and **registration** was required.
 - **Descent test in (a):** the person, a parent or a grandparent must have been born in undivided India, as defined in the Government of India Act, 1935. This links them to the territory.
 - **Overrides Article 5:** the words "notwithstanding anything in Article 5" mean a person who qualifies under Article 6 does not need to meet Article 5's conditions, such as five years' residence.
@@ -33,7 +33,8 @@ Notwithstanding Article 5, a person who has **migrated to India from the territo
 Remember five points:
 
 - The cut-off is **19 July 1948**, when the **permit system** began
-- **Before it:** ordinary residence is enough. **On or after it:** registration was required, with an application before 26 January 1950
+- **Before it:** ordinary residence since migration plus the ancestry requirement. **On or after it:** registration was required, with an application before 26 January 1950
 - The proviso needs **six months' residence** before applying
 - Descent in (a) covers **person, parent or grandparent** born in India under the **Government of India Act, 1935**
 - It begins with **"notwithstanding Article 5"** and covers only citizenship **at commencement**
+

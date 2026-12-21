@@ -7,25 +7,25 @@ Nothing in Articles 5 to 10 **takes away from the power of Parliament** to make 
 
 ## Key points
 
-- **Part II is only a starting point.** Articles 5 to 10 decide who was a citizen on **26 January 1950**. Article 11 hands everything else to Parliament.
+- **Part II is only a starting point.** Articles 5–10 establish the constitutional framework, including Article 8’s provision for registration applications before or after commencement. Article 11 preserves Parliament’s continuing legislative competence.
 - **Parliament's power is wide.** It covers acquiring, losing and regulating citizenship, so Parliament can change the rules by ordinary law, subject to the Constitution's other limits.
 - **Union List, Entry 17:** "citizenship, naturalisation and aliens" is a Union subject, so State Legislatures cannot make laws on it.
-- **Not a limit on Part III.** A citizenship law must still meet Fundamental Rights such as Article 14, and the basic structure.
+- **Constitutional limits remain.** Citizenship legislation must satisfy applicable Fundamental Rights and legislative-competence requirements. The basic-structure doctrine primarily limits constitutional amendments; do not automatically describe it as a freestanding test for every ordinary law.
 - **Why the Constitution did this:** the framers wanted the original rules to deal with Partition, and expected later rules to be adjusted by Parliament as circumstances changed.
 
 ## Citizenship Act, 1955
 
-Parliament used Article 11 to enact the **Citizenship Act, 1955**. It has been amended in **1986, 1992, 2003, 2005, 2015 and 2019**.
+Parliament used Article 11 to enact the **Citizenship Act, 1955**. Important amendment years include **1985, 1986, 1992, 2003, 2005, 2015 and 2019**; this is a selected historical list, not an exhaustive current amendment register.
 
 **Ways to acquire citizenship**
 
 - **By birth (Section 3):** the rules changed over time.
-    - Born in India between 26 January 1950 and 1 July 1987: a citizen by birth.
-    - Between 1 July 1987 and 3 December 2004: at least one parent must be an Indian citizen.
+    - Born in India from 26 January 1950 through 30 June 1987: a citizen by birth.
+    - From 1 July 1987 through 2 December 2004: at least one parent must be an Indian citizen.
     - On or after 3 December 2004: both parents must be citizens, or one a citizen and the other not an illegal migrant.
-- **By descent (Section 4):** born abroad to an Indian citizen parent, subject to registration with an Indian consulate.
+- **By descent (Section 4):** birth abroad; parentage, dates, consular registration and other conditions vary. See [[1. Acquisition of citizenship]] for the period-wise rules.
 - **By registration (Section 5):** for persons of Indian origin and certain others, including spouses of citizens.
-- **By naturalisation (Section 6):** after residence, generally for 11 years.
+- **By naturalisation (Section 6):** normally subject to 12 months immediately before application plus an aggregate 11 years in the preceding 14 years, and other qualifications; statutory concessions/relaxations can apply.
 - **By incorporation of territory (Section 7):** when new territory becomes part of India, for example Pondicherry.
 
 **Ways to lose citizenship**
@@ -38,14 +38,13 @@ Parliament used Article 11 to enact the **Citizenship Act, 1955**. It has been a
 
 ## Other citizenship provisions Parliament has made
 
-- **Section 6A (Assam Accord, 1985):** special rules for migrants who entered Assam on specified dates. As far as I know, the Supreme Court upheld its validity by a 4:1 majority in 2024, so check the judgment before using it in an answer.
-- **Citizenship (Amendment) Act, 2019 (CAA):** it gives a faster route, with five years' residence and not 11, to members of six communities (Hindu, Sikh, Buddhist, Jain, Parsi and Christian) from **Pakistan, Bangladesh and Afghanistan** who entered India on or before 31 December 2014.
+- **Section 6A (Assam Accord, 1985):** special rules for migrants who entered Assam on specified dates. The Supreme Court upheld Section 6A by a **4:1 majority on 17 October 2024**. See [[4. Assam Accord, CAA and citizenship registers]].
+- **Citizenship (Amendment) Act, 2019 (CAA):** provides a conditional route for specified members of six communities from **Afghanistan, Bangladesh and Pakistan** who entered by **31 December 2014** and meet the statutory exemption requirements. The aggregate naturalisation period is reduced from 11 to 5 years; other conditions remain. It is not automatic citizenship. See [[4. Assam Accord, CAA and citizenship registers]].
 
-## The CAA: a matter still before the courts
+## CAA litigation and current affairs
 
-- The Supreme Court fixed the final hearing on over 243 petitions challenging the CAA and the Citizenship (Amendment) Rules, 2024, starting the week of 5 May 2026. The rules were notified on 11 March 2024, and the Court did not stay the Act at that point.
-- Petitioners argue that the Act's religious basis for classification violates the right to equality under Article 14. The Government argues that the Act does not affect the citizenship of any existing citizen, and that leaving some groups out of a concession does not in itself violate Article 14.
-- I found no report of a final judgment, so treat the matter as pending and check the latest status before using it in an answer.
+Court schedules and case status change. This chapter explains the statutory scheme and does **not** claim a verified current final disposition of every CAA challenge. Consult a dated Supreme Court order before recording its litigation status. See [[4. Assam Accord, CAA and citizenship registers]].
+
 ## Exam tip
 
 Remember five points:
@@ -55,3 +54,4 @@ Remember five points:
 - **Entry 17** of the Union List covers citizenship
 - Ways to acquire citizenship: **birth, descent, registration, naturalisation, incorporation of territory**, and ways to lose it: **renunciation, termination, deprivation**
 - **OCI is not citizenship**, and the **CAA, 2019** and **Section 6A** are the usual current-affairs links
+

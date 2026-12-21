@@ -31,4 +31,5 @@ These are things like:
 
 Remember **Article 4(2)** and the two schedules, **First (States and UTs)** and **Fourth (Rajya Sabha seats)**. A common question asks which articles of Part I need only a simple majority.
 
-Part II (Citizenship, Articles 5 to 11) comes next. I can cover Article 5 or make a quiz on Part I.
+Continue with [[1. Integration of princely States]] to complete the historical part of this chapter.
+

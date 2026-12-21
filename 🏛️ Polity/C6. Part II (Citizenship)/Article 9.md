@@ -10,8 +10,8 @@ A person shall **not be a citizen of India** by virtue of **Article 5**, and sha
 ## Key points
 
 - **It is an exclusion clause.** It takes away citizenship from people who would otherwise qualify under Articles 5, 6 or 8.
-- **"Voluntarily" is the key word.** Citizenship given automatically, for example to a child at birth, or imposed without the person's consent, does not count as voluntary acquisition.
-- **Only at commencement.** Like Articles 5 to 8, it decides who was a citizen on **26 January 1950**. It does not apply to acquisitions after that date.
+- **"Voluntarily" is the key word.** Automatic foreign nationality at birth is not necessarily voluntary acquisition; minors, descent rules, passport evidence and later conduct require separate analysis.
+- **Constitutional exclusion:** Read Article 9 with Articles 5, 6 and 8. Later loss of citizenship is principally addressed by Section 9 of the Citizenship Act; avoid overlooking Article 8’s express registration wording.
 - **After 1950:** **Section 9 of the Citizenship Act, 1955** (made under Article 11) provides that a citizen who **voluntarily acquires the citizenship of another country** after 26 January 1950 **ceases to be an Indian citizen**. The Act sets out how a dispute is decided.
 
 ## What Does "Voluntarily Acquired" Mean?
@@ -39,7 +39,7 @@ The rules also provide a framework for determining whether, when and how foreign
 ---
 ## Case law
 
-- **Izhar Ahmad Khan v. Union of India (1962):** the Supreme Court dealt with the rules under Section 9 of the Citizenship Act. As far as I know, the Court upheld the rule that obtaining a **foreign passport** is **conclusive proof** that a person has voluntarily acquired that country's citizenship. Check the case before using the exact holding in an answer.
+- **Izhar Ahmad Khan v. Union of India (16 February 1962):** The majority upheld the challenged foreign-passport evidentiary rule under the then Citizenship Rules, 1956. Do not describe the case as a judgment directly on the later 2009 Rules. [Supreme Court judgment](https://api.sci.gov.in/jonew/judis/3963.pdf).
 
 ## Exam tip
 
@@ -47,8 +47,7 @@ Remember five points:
 
 - It excludes persons who **voluntarily acquired foreign citizenship**, under **Articles 5, 6 and 8**
 - The key word is **"voluntarily"**
-- It applies only to the position **at commencement**, and **Section 9 of the 1955 Act** covers later cases
+- Distinguish the constitutional exclusion from **Section 9 of the 1955 Act**, which governs statutory termination
 - It reflects **single citizenship**, with **no dual citizenship**
 - **Izhar Ahmad Khan (1962)** is the case on a **foreign passport** as proof
-
 

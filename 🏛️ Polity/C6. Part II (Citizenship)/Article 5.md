@@ -1,7 +1,7 @@
 # Article 5: Citizenship at the commencement of the Constitution
 ## What it says
 
-Birth(in India) - Parentage(either) - Residence(> 5 year)
+Birth(in India) - Parentage(either) - Residence(≥ 5 years)
 
 At the commencement(પ્રારંભ) of the Constitution (**26 January 1950**), every person who has their **domicile(રહેઠાણ) in the territory of India** is a citizen of India if **any one** of these is true:
 
@@ -18,7 +18,7 @@ At the commencement(પ્રારંભ) of the Constitution (**26 January 195
 
 - **Domicile is compulsory.** It is the first test. After that, **one** of (a), (b) or (c) must also be satisfied, not all three.
 - **Memory aid:** birth, parent, five years.
-- **Only the initial body of citizens.** Articles 5 to 9 deal with who became a citizen **on 26 January 1950**. Later citizenship is governed by **Parliament's law** under Article 11, the **Citizenship Act, 1955**.
+- **Only the initial body of citizens.** Part II establishes the constitutional citizenship framework associated with commencement; **Article 8 expressly permits applications before or after commencement**. Later citizenship is governed by **Parliament's law** under Article 11, the **Citizenship Act, 1955**.
 - **Domicile** is not defined in the Constitution. Courts treat it as a **permanent home** together with an **intention to stay permanently**. Domicile differs from residence, which can be temporary.
 - **"Ordinarily resident"** means a settled, habitual residence and not a casual or short stay.
 - **No requirement of religion, caste or language.** The article uses birth, parentage and residence only.
@@ -30,6 +30,7 @@ Remember five points:
 
 - The cut-off date is **26 January 1950**
 - **Domicile plus one of three conditions**: birth in India, a parent born in India, or five years' ordinary residence
-- Articles 5 to 9 apply **only at commencement**
+- Articles 5–9 address the constitutional citizenship framework; remember **Article 8’s before-or-after application wording**
 - **Article 11** lets Parliament make later laws, which is why the **Citizenship Act, 1955** exists
 - **Domicile means permanent home plus intention to stay**, not just residence
+
