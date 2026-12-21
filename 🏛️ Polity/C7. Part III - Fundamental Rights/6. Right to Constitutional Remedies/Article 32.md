@@ -15,12 +15,12 @@ A guaranteed right needs an effective remedy. Article 32 makes the **right to mo
 
 ## Article 32 versus Article 226
 
-| Point | Article 32 | Article 226 |
-| --- | --- | --- |
-| Court | Supreme Court | High Court |
-| Purpose | Enforcement of Fundamental Rights | Fundamental Rights **and other legal rights** |
-| Status | Right to move the Court is itself a Fundamental Right | Constitutional remedial jurisdiction; not itself a Part III right |
-| Territorial basis | Nationwide Supreme Court jurisdiction | Relevant territory/person/authority or cause of action wholly or partly within territory |
+| Point              | Article 32                                                                                | Article 226                                                                                    |
+| ------------------ | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Court              | Supreme Court                                                                             | High Court                                                                                     |
+| Purpose            | Enforcement of Fundamental Rights                                                         | Fundamental Rights **and other legal rights**                                                  |
+| Status             | Right to move the Court is itself a Fundamental Right                                     | Constitutional remedial jurisdiction; not itself a Part III right                              |
+| Territorial basis  | Nationwide Supreme Court jurisdiction                                                     | Relevant territory/person/authority or cause of action wholly or partly within territory       |
 | Alternative remedy | Direct constitutional guarantee; Court can still regulate procedure and appropriate forum | Ordinarily discretionary; alternative effective remedy is relevant, with recognised exceptions |
 
 **Wider jurisdiction does not mean a “higher” court:** Article 226 has wider subject-matter reach, while the Supreme Court is the apex court.
@@ -31,7 +31,3 @@ A guaranteed right needs an effective remedy. Article 32 makes the **right to mo
 - **PIL** relaxes standing in appropriate public-interest cases, especially for people unable to approach courts themselves. It does not turn publicity, private quarrels or every policy disagreement into a valid petition.
 - **L. Chandra Kumar (1997):** judicial review under Articles 32 and 226/227 is part of the basic structure; tribunals cannot wholly replace constitutional courts’ review.
 - Do not use Article 32 merely to enforce an ordinary contractual right without a Fundamental Rights basis.
-
-Read next: [[🏛️ Polity/C7. Part III - Fundamental Rights/6. Right to Constitutional Remedies/Five writs|Five writs]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Emergency and Fundamental Rights|Emergency and Fundamental Rights]].
-
-[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]
