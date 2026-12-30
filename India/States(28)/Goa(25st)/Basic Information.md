@@ -1,0 +1,7 @@
+- **Capital:** Panaji
+- **Statehood Day:** 30 May
+- **Goa Liberation Day:** 19 December
+- **56th Constitutional Amendment Act, 1987:** Constitutional provisions relating to Goa's statehood, including Article 371-I.
+- **Article 371-I:** Special provision regarding Goa.
+- **Official language:** Konkani
+- **Smallest state of India by geographical area:** Goa.

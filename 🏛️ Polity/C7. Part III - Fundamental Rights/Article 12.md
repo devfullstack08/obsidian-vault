@@ -109,4 +109,3 @@ Remember five points:
 - **BCCI is not State** (Zee Telefilms, 2005)
 - Courts are not "State" when acting **judicially**, but are when acting **administratively**
 
-[[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]

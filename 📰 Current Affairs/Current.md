@@ -22,3 +22,9 @@ World Book Capital 2027 =Medellin(Republic of Colombia) located in South Americ
 
 ---
 Travel + Tourism (WEF: world economic forum) = India Rank 31.
+
+
+KIFF 2026 - Angh(Nagaland )
+
+Exercise: "Sanjha Shakti" -> Joint Indian Military-Civil Fusion at Dighi Hills Range(MH) 
+

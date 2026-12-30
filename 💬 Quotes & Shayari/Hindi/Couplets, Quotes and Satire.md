@@ -101,19 +101,14 @@ This note compiles all kinds of interesting couplets, poetry, political/social s
 
 ## 5. On a Servant's Life
 
-### Original & Transliteration:
 * **Hindi:**
   दास तू शर्मा,
   दास का जीवन कहाँ अपना।
   यदि वो चाहे तो जीना,
   अन्यथा मरण।
-* **Transliterated:**
-  *"Das tu sharma, das ka jivan kahan apna. Yadi vo chahe to jeena, anyatha maran."*
-  *(As heard: "Das tu sharma das ka jivan kaha apna udi vo chahe to jina unytha maran")*
 
-* **Author:** Not recorded.
 * **English Translation:**
   *"Servant, feel the shame of it: a servant's life is not his own. If the master wishes, he lives; otherwise, it is death."*
-* **Meaning:**
-  A **das** does not own his life. Living and dying sit with the one he serves. The first line cuts the pretence that a dependent life is still his to direct. Read one way, the master is a king. Read the other way, the master is God, and the servant is the soul.
+----
+
 

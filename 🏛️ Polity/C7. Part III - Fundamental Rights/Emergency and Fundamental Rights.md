@@ -1,12 +1,12 @@
 # Emergency and Fundamental Rights — Articles 358 and 359
 
-| Point | Article 358 | Article 359 |
-| --- | --- | --- |
-| Trigger | National Emergency based on **war/external aggression** | Presidential order during a National Emergency, including one based on armed rebellion |
-| Rights concerned | Article **19** | Rights specified in the order, **excluding Articles 20 and 21** |
-| Automatic? | Operates automatically within its constitutional conditions | Requires a **Presidential order** |
-| Nature | Relaxes Article 19 constraints on qualifying State laws/actions | Suspends the right to move courts for enforcement of specified rights and pending enforcement proceedings for the prescribed period |
-| Reach | Subject to territorial provisions and emergency-law conditions | Order may cover whole/part of India; duration and terms matter |
+| Point            | Article 358                                                     | Article 359                                                                                                                         |
+| ---------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Trigger          | National Emergency based on **war/external aggression**         | Presidential order during a National Emergency, including one based on armed rebellion                                              |
+| Rights concerned | Article **19**                                                  | Rights specified in the order, **excluding Articles 20 and 21**                                                                     |
+| Automatic?       | Operates automatically within its constitutional conditions     | Requires a **Presidential order**                                                                                                   |
+| Nature           | Relaxes Article 19 constraints on qualifying State laws/actions | Suspends the right to move courts for enforcement of specified rights and pending enforcement proceedings for the prescribed period |
+| Reach            | Subject to territorial provisions and emergency-law conditions  | Order may cover whole/part of India; duration and terms matter                                                                      |
 
 ## Safeguards after the 44th Amendment
 

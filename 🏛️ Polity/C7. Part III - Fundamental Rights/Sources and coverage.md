@@ -30,3 +30,12 @@ See [[🏛️ Polity/C7. Part III - Fundamental Rights/Verified case updates|Ver
 - Original notes were backed up before editing; image embeds and article files were retained.
 
 [[🏛️ Polity/C7. Part III - Fundamental Rights/00. Index|Chapter 7 Index]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|References]]
+
+
+## Writs — supporting references
+
+
+- [CBSE Class XI Legal Studies — writs](https://cbseacademic.nic.in/web_material/publication/Legal_Studies_Book_v8_XI.pdf): purposes and basic distinctions.
+- [Supreme Court — State of West Bengal v. Anindya Sundar Das (2022)](https://api.sci.gov.in/supremecourt/2022/29039/29039_2022_2_1502_38899_Judgement_11-Oct-2022.pdf): quo warranto, statutory eligibility and limits on comparing candidates.
+- [[🏛️ Polity/C7. Part III - Fundamental Rights/6. Right to Constitutional Remedies/Article 32|Article 32 and Article 226 comparison]] · [[🏛️ Polity/C7. Part III - Fundamental Rights/Sources and coverage|Chapter references]]
+

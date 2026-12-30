@@ -16,17 +16,17 @@
 | Memorial               | Chaitya Bhoomi, Dadar, Mumbai.                    |
 **Important movements and organisations:**
 
-|Year|Event|
-|---|---|
-|1920|Mooknayak newspaper|
-|1924|Bahishkrit Hitakarini Sabha|
-|1927|Mahad Satyagraha|
-|1930|Kalaram Temple Satyagraha|
-|1932|Poona Pact|
-|1936|Independent Labour Party|
-|1942|Scheduled Castes Federation|
-|1947|Chairman of the Drafting Committee|
-|1956|Embraced Buddhism|
+| Year | Event                              |
+| ---- | ---------------------------------- |
+| 1920 | Mooknayak newspaper                |
+| 1924 | Bahishkrit Hitakarini Sabha        |
+| 1927 | Mahad Satyagraha                   |
+| 1930 | Kalaram Temple Satyagraha          |
+| 1932 | Poona Pact                         |
+| 1936 | Independent Labour Party           |
+| 1942 | Scheduled Castes Federation        |
+| 1947 | Chairman of the Drafting Committee |
+| 1956 | Embraced Buddhism                  |
 
 **Important books:**
 

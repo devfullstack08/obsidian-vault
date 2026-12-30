@@ -1,0 +1,3 @@
+- According to the ancient legend, Goddess Sati committed self-immolation in the fire pit of **yagna kund**, due to an insult committed by her father Daksha towards her consort(જીવનસાથી) Lord Shiva during the Yagna.
+- Raged by the death of Sati, Shiva destroyed the Yagna of Daksh and with the body of Sati in his hands started to do 'Taandav'
+- Lord Vishnu cut the dead body of Goddess Sati with his Sudarshan Chakra to free Lord Shiva from the grief caused by her death. Parts of the dead body of Goddess Sati were scattered to fifty-two different places, which were consecrated as Shakta pitha.

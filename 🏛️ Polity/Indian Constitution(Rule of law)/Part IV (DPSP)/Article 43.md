@@ -60,15 +60,6 @@ The four Labour Codes came into force on **21 November 2025**, consolidating 29 
 
 This is an important contemporary connection with Article 43, although a legal minimum wage is not necessarily equivalent to the constitutional ideal of a living wage.
 
-## Related Directive Principles
-
-- **Article 39(d):** equal pay for equal work for men and women.
-- **Article 39(e):** protection of workers' health and strength.
-- **Article 41:** right to work, education and public assistance.
-- **Article 42:** just and humane conditions of work and maternity relief.
-- **Article 43A:** participation of workers in management.
-- **Article 43B:** promotion of co-operative societies.
-
 **Exam trap:** Article 43A was inserted by the 42nd Amendment Act, 1976, and Article 43B by the 97th Amendment Act, 2011. Article 43 itself was already present in the original Constitution.
 
 ## Article 43A (added in 1976)
