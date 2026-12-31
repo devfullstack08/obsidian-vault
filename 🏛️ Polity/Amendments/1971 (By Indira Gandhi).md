@@ -1,5 +1,6 @@
 ## 24th Constitutional Amendment Act, 1971
 
+**Purpose:** Overcome the restrictions imposed by the Golaknath judgment.
 ### Changes made to the Constitution
 
 | Article                 | Change made                                                                                                                           |
@@ -15,14 +16,15 @@
 -----
 ## 25th Constitutional Amendment Act, 1971
 
-- **Articles affected:** Articles 31 and 31C
+- **Effective:** 20 April 1972.
+- **Articles affected:** Articles 31 and 31C, which became the central provision in the conflict between FR and DPSP.
 - **Objective:** To overcome the Supreme Court's judgment in the **R. C. Cooper v. Union of India (1970)** — Bank Nationalisation Case.
 
 | Article                            | Change made                                                                                                                                                                                         |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Article 31(2)**                  | Replaced the word "Compensation" with "Amount" for compulsory acquisition of property by the State. The adequacy of the amount could not be challenged in court merely because it was insufficient. |
 | **Article 31(2B)**                 | Added a new clause stating that Article 19(1)(f) shall not apply to laws concerning compulsory acquisition or requisition of property under Article 31(2).                                          |
-| **Article 31C — First provision**  | Gave precedence to DPSPs under Articles 39(b) and 39(c) over Fundamental Rights under Articles 14, 19 and 31.                                                                                       |
+| **Article 31C — First provision**  | Laws implementing Article 39(b) or 39(c) could not be invalidated for violating Articles 14, 19 or 31.                                                                                              |
 | **Article 31C — Second provision** | Attempted to prohibit judicial review of whether a law actually implemented the principles under Articles 39(b) and 39(c).                                                                          |
 
 ### Related Directive Principles of State Policy
