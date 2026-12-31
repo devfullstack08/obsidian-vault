@@ -1,6 +1,4 @@
-**Landmark judgment — Basic Structure Doctrine**
-Petitioner: **Kesavananda Bharati**
-CJI: **Justice S. M. Sikri**
+**Landmark judgment** — The Supreme Court established the **Basic Structure Doctrine**.
 
 **Justice H. R. Khanna**
 Decisive majority opinion
@@ -11,6 +9,7 @@ Decisive majority opinion
 | **Prime Minister**         | Indira Gandhi                                 |
 | **President**              | V. V. Giri                                    |
 | **Chief Justice of India** | S. M. Sikri                                   |
+| **Petitioner**             | Kesavananda Bharati                           |
 | **Petitioner's advocate**  | Nani Palkhivala                               |
 | **Bench strength**         | 13 judges                                     |
 | **Majority judgment**      | 7:6                                           |
@@ -112,3 +111,6 @@ Other recognised features include:
 **Remember for Mains:** The Kesavananda Bharati judgment established that Parliament's amending power is extensive but not unlimited. Parliament is a creation of the Constitution and cannot destroy the Constitution from which it derives its authority.
 
 **Original judgment:** [Supreme Court of India — Kesavananda Bharati Case, 1973](https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/?utm_source=chatgpt.com)
+
+
+

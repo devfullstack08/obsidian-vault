@@ -1,9 +1,11 @@
+**Judgment:** 9 April 1951.
+
 This landmark Supreme Court judgment dealt with the conflict between **Fundamental Rights (FRs)** and **Directive Principles of State Policy (DPSPs)**. It became a major reason behind the **1st Constitutional Amendment Act, 1951**.
 
 ## 1. Background
 
 - The Madras government had issued a Communal Government Order (Communal G.O.).
-- Under this order, seats in medical and engineering colleges were allocated among different communities on the basis of caste and religion.
+- Under this order, seats in medical and engineering colleges were allocated among different communities on the basis of caste and religion(Article 46).
 - Champakam Dorairajan challenged the order, arguing that it violated her Fundamental Rights.
 
 ## 2. Communal G.O. – Distribution of seats
@@ -40,7 +42,6 @@ The Supreme Court held that:
 - Directive Principles could not override Fundamental Rights.
 - Where a conflict arose, Fundamental Rights prevailed over DPSPs.
 - The State could not justify a violation of Fundamental Rights merely by referring to Article 46.
-
 ## 5. Government's response
 
 - **Champakam Dorairajan Case (1951)**
